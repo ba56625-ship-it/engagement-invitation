@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nourhan &amp; Fathy — Engagement Invitation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: {
+                            50: '#f8f7fc', 100: '#efeef8', 200: '#dcd9f0', 500: '#6e5fa3',
+                            700: '#493b75', 800: '#352a58', 900: '#241c3d',
+                        },
+                        gold: { 300: '#e8d08a', 400: '#d4af37', 500: '#b89223' }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'], amiri: ['Amiri', 'serif'],
+                        couple: ['Cormorant Garamond', 'serif'], sig: ['Great Vibes', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; background: radial-gradient(circle at top, #f8f7fc 0%, #ebe7f5 55%, #e1daf0 100%); color: #241c3d; overflow-x: hidden; }
+        #splash-screen { transition: opacity 0.6s ease, transform 0.6s ease; }
+        #splash-screen.hidden-splash { opacity: 0; transform: scale(1.03); pointer-events: none; }
+        .luxury-card { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(12px); border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 20px 50px rgba(36, 28, 61, 0.08); }
+        .gold-divider { height: 1px; background: linear-gradient(90deg, transparent, #d4af37, transparent); }
+        .ornament-frame { border: 1px solid rgba(212, 175, 55, 0.45); box-shadow: inset 0 0 0 6px rgba(255, 255, 255, 0.65), inset 0 0 0 7px rgba(212, 175, 55, 0.25); }
+        @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+        .float-slow { animation: floatSlow 4.5s ease-in-out infinite; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center py-6 px-4 sm:px-6">
+    <div id="splash-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-gradient-to-b from-royal-900 via-royal-800 to-royal-900 text-white px-6 text-center">
+        <div class="max-w-md w-full rounded-3xl p-8 sm:p-10 bg-white/5 backdrop-blur-md border border-gold-400/35 shadow-2xl space-y-6">
+            <div class="float-slow text-gold-300 text-2xl">✦ ❧ ✦</div>
+            <p class="text-gold-300 tracking-[0.22em] text-xs sm:text-sm font-semibold">ENGAGEMENT INVITATION</p>
+            <h1 class="font-couple text-2xl sm:text-4xl font-bold text-white leading-tight max-w-full tracking-normal flex items-center justify-center gap-2 sm:gap-3 whitespace-nowrap"><span>Nourhan</span><span class="text-gold-400">&amp;</span><span>Fathy</span></h1>
+            <div class="gold-divider"></div>
+            <p class="text-royal-100/90 text-sm sm:text-base leading-relaxed font-amiri">تتشرف عائلتا العروسين بدعوتكم لمشاركتنا فرحة العمر وأجمل اللحظات</p>
+            <button id="open-invite-btn" type="button" class="mt-2 inline-flex items-center justify-center gap-2 px-9 py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-gold-300 hover:from-gold-300 hover:to-gold-400 text-royal-900 font-bold text-sm sm:text-base shadow-lg shadow-gold-400/25 transition cursor-pointer"><span>افتح الدعوة</span></button>
+        </div>
+    </div>
+    <main class="w-full max-w-2xl space-y-6">
+        <section class="luxury-card ornament-frame rounded-3xl p-7 sm:p-10 text-center space-y-5">
+            <p class="text-xs sm:text-sm font-bold text-gold-500 tracking-wider">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+            <div class="text-gold-400 text-lg tracking-widest">❖</div>
+            <h2 class="font-couple text-xl sm:text-3xl font-bold text-royal-900 max-w-full tracking-normal flex items-center justify-center gap-2 sm:gap-3 whitespace-nowrap"><span>Nourhan</span><span class="text-gold-500">♥</span><span>Fathy</span></h2>
+            <p class="text-royal-700 font-amiri text-lg sm:text-xl leading-relaxed max-w-lg mx-auto">بقلوب يملؤها الحب والامتنان، ندعوكم لمشاركتنا أجمل اللحظات بمناسبة خطوبتنا المباركة.</p>
+            <div class="gold-divider my-4"></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                <div class="bg-royal-50/90 rounded-2xl p-4 border border-gold-400/30"><p class="text-royal-500 text-xs mb-1">التاريخ</p><p class="font-bold text-royal-900">Friday • 1/1/2027</p></div>
+                <div class="bg-royal-50/90 rounded-2xl p-4 border border-gold-400/30"><p class="text-royal-500 text-xs mb-1">الموعد</p><p class="font-bold text-royal-900">8:00 PM</p></div>
+            </div>
+        </section>
+        <section class="luxury-card rounded-3xl p-6 sm:p-8 text-center">
+            <h3 class="font-amiri text-2xl font-bold text-royal-900 mb-4">العد التنازلي للحفل</h3>
+            <div id="countdown" class="grid grid-cols-4 gap-2 sm:gap-4">
+                <div class="bg-royal-800 text-white rounded-2xl p-3 sm:p-4"><div id="cd-days" class="text-xl sm:text-3xl font-bold text-gold-300">00</div><div class="text-[11px] sm:text-xs text-royal-100 mt-1">يوم</div></div>
+                <div class="bg-royal-800 text-white rounded-2xl p-3 sm:p-4"><div id="cd-hours" class="text-xl sm:text-3xl font-bold text-gold-300">00</div><div class="text-[11px] sm:text-xs text-royal-100 mt-1">ساعة</div></div>
+                <div class="bg-royal-800 text-white rounded-2xl p-3 sm:p-4"><div id="cd-minutes" class="text-xl sm:text-3xl font-bold text-gold-300">00</div><div class="text-[11px] sm:text-xs text-royal-100 mt-1">دقيقة</div></div>
+                <div class="bg-royal-800 text-white rounded-2xl p-3 sm:p-4"><div id="cd-seconds" class="text-xl sm:text-3xl font-bold text-gold-300">00</div><div class="text-[11px] sm:text-xs text-royal-100 mt-1">ثانية</div></div>
+            </div>
+        </section>
+        <section class="luxury-card rounded-3xl p-6 sm:p-8 text-center space-y-4">
+            <h3 class="font-amiri text-2xl font-bold text-royal-900">مكان الحفل</h3>
+            <p class="text-sm text-royal-700">نسعد بتشريفكم في موقع الحفل المحدد على الخريطة</p>
+            <a href="https://maps.app.goo.gl/RkduuELE6U9zGFep8?g_st=ac" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-royal-800 hover:bg-royal-700 text-white text-sm font-bold shadow transition"><span>فتح في الخريطة</span></a>
+        </section>
+        <section class="luxury-card rounded-3xl p-6 sm:p-8">
+            <h3 class="font-amiri text-2xl font-bold text-royal-900 text-center mb-4">سجل التهاني</h3>
+            <form id="guestbook-form" class="space-y-3 mb-5">
+                <input type="text" id="guest-name" placeholder="اكتب اسمك *" required class="w-full px-4 py-2.5 rounded-xl bg-white border border-royal-200 text-sm focus:outline-none focus:border-royal-500">
+                <textarea id="guest-wish" rows="3" placeholder="اكتب تهنئتك هنا *" required class="w-full px-4 py-2.5 rounded-xl bg-white border border-royal-200 text-sm focus:outline-none focus:border-royal-500 resize-none"></textarea>
+                <button type="submit" class="w-full py-2.5 rounded-full bg-royal-800 hover:bg-royal-700 text-white text-sm font-bold shadow transition cursor-pointer">إرسال التهنئة</button>
+            </form>
+            <div id="wish-success-msg" class="hidden bg-white rounded-xl p-4 border border-gold-400/60 text-center text-sm text-royal-800 mb-4">شكرًا لك على تهنئتك الجميلة! تم استلام رسالتك بنجاح.</div>
+            <div id="admin-wishes-wrapper" class="hidden mt-4 space-y-3">
+                <div class="flex items-center justify-between"><p class="text-xs font-bold text-royal-700">التهاني الواردة (تظهر لك فقط):</p><button id="clear-wishes-btn" type="button" class="text-xs text-red-600 hover:underline cursor-pointer">مسح الكل</button></div>
+                <div id="wishes-list" class="space-y-2.5"></div>
+            </div>
+        </section>
+        <footer class="flex items-center justify-between py-4 px-2"><p class="font-sig text-4xl text-royal-900">A.rhman</p><p class="text-xs text-royal-600">بكل الحب</p></footer>
+    </main>
+    <audio id="bg-music" loop preload="auto"></audio>
+    <button id="music-toggle-btn" type="button" aria-label="تشغيل أو إيقاف الموسيقى" class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-royal-800 hover:bg-royal-700 text-gold-300 shadow-xl border border-gold-400/40 flex items-center justify-center transition cursor-pointer hidden">
+        <svg id="music-icon-on" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/></svg>
+        <svg id="music-icon-off" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/><path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"/></svg>
+    </button>
+    <script>
+        (function () {
+            const openInviteBtn = document.getElementById('open-invite-btn');
+            const splashScreen = document.getElementById('splash-screen');
+            const musicToggleBtn = document.getElementById('music-toggle-btn');
+            const musicIconOn = document.getElementById('music-icon-on');
+            const musicIconOff = document.getElementById('music-icon-off');
+            let isPlaying = false, fallbackTimer = null, audioCtx = null;
+            function setMusicUI(playing) {
+                isPlaying = playing;
+                if (musicIconOn && musicIconOff) { musicIconOn.classList.toggle('hidden', !playing); musicIconOff.classList.toggle('hidden', playing); }
+            }
+            function stopFallback() { if (fallbackTimer) { clearInterval(fallbackTimer); fallbackTimer = null; } }
+            function startRomanticMusic() {
+                try {
+                    const Ctx = window.AudioContext || window.webkitAudioContext;
+                    if (!Ctx) return;
+                    if (!audioCtx) audioCtx = new Ctx();
+                    if (audioCtx.state === 'suspended') audioCtx.resume();
+                    stopFallback();
+                    const melody = [{f:293.66,d:1.4},{f:349.23,d:1.1},{f:440,d:1.5},{f:466.16,d:1.3},{f:440,d:1.2},{f:392,d:1.1},{f:349.23,d:1.4},{f:329.63,d:1.6},{f:293.66,d:1.8}];
+                    const padChords = [[146.83,220],[174.61,261.63],[196,293.66],[146.83,220]];
+                    let step = 0, chordIdx = 0;
+                    const playStep = () => {
+                        if (!isPlaying || !audioCtx) return;
+                        const now = audioCtx.currentTime, note = melody[step % melody.length];
+                        const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+                        osc.type = 'triangle'; osc.frequency.setValueAtTime(note.f, now);
+                        gain.gain.setValueAtTime(0.0001, now); gain.gain.exponentialRampToValueAtTime(0.045, now + 0.14); gain.gain.exponentialRampToValueAtTime(0.0001, now + note.d);
+                        osc.connect(gain); gain.connect(audioCtx.destination); osc.start(now); osc.stop(now + note.d + 0.05);
+                        if (step % 2 === 0) {
+                            const chord = padChords[chordIdx % padChords.length];
+                            chord.forEach((freq) => {
+                                const padOsc = audioCtx.createOscillator(), padGain = audioCtx.createGain();
+                                padOsc.type = 'sine'; padOsc.frequency.setValueAtTime(freq, now);
+                                padGain.gain.setValueAtTime(0.0001, now); padGain.gain.exponentialRampToValueAtTime(0.018, now + 0.6); padGain.gain.exponentialRampToValueAtTime(0.0001, now + 2.5);
+                                padOsc.connect(padGain); padGain.connect(audioCtx.destination); padOsc.start(now); padOsc.stop(now + 2.6);
+                            }); chordIdx++;
+                        }
+                        step++;
+                    };
+                    setMusicUI(true); playStep(); fallbackTimer = setInterval(playStep, 1150);
+                } catch (_) { setMusicUI(false); }
+            }
+            function playMusic() { startRomanticMusic(); }
+            function pauseMusic() { stopFallback(); setMusicUI(false); }
+            if (openInviteBtn) openInviteBtn.addEventListener('click', () => {
+                try { window.scrollTo({top:0,behavior:'instant'}); } catch (_) {}
+                if (splashScreen) { splashScreen.classList.add('hidden-splash'); setTimeout(() => { splashScreen.style.display='none'; splashScreen.remove(); }, 620); }
+                if (musicToggleBtn) musicToggleBtn.classList.remove('hidden');
+                try { playMusic(); } catch (_) {}
+            });
+            if (musicToggleBtn) musicToggleBtn.addEventListener('click', () => { if (isPlaying) pauseMusic(); else playMusic(); });
+            const targetDate = new Date(2027,0,1,20,0,0);
+            function updateCountdown() {
+                const diff = Math.max(0, targetDate.getTime() - Date.now());
+                const values = [Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];
+                ['cd-days','cd-hours','cd-minutes','cd-seconds'].forEach((id,i) => { const el=document.getElementById(id); if(el) el.textContent=String(values[i]).padStart(2,'0'); });
+            }
+            updateCountdown(); setInterval(updateCountdown,1000);
+        })();
+    </script>
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, deleteDoc, doc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const form = document.getElementById('guestbook-form'), submitBtn = form ? form.querySelector('button[type="submit"]') : null;
+        const successMsg = document.getElementById('wish-success-msg'), adminWrapper = document.getElementById('admin-wishes-wrapper');
+        const wishesList = document.getElementById('wishes-list'), clearBtn = document.getElementById('clear-wishes-btn');
+        const isAdmin = new URLSearchParams(window.location.search).get('admin') === '1';
+        let db = null, currentUser = null, wishesCol = null, currentWishes = [];
+        function escapeHtml(str) { return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;'); }
+        function formatTimestamp(ts) {
+            if (!ts) return 'الآن';
+            try { return new Date(ts).toLocaleString('ar-EG',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}); } catch (_) { return 'الآن'; }
+        }
+        function showGuestMessage(text,isError=false) {
+            if (!successMsg) return;
+            successMsg.textContent=text; successMsg.classList.remove('hidden','text-royal-800','border-gold-400/60','text-red-700','border-red-300');
+            successMsg.classList.add(...(isError?['text-red-700','border-red-300']:['text-royal-800','border-gold-400/60']));
+            setTimeout(()=>successMsg.classList.add('hidden'),5000);
+        }
+        function renderAdminWishes(items) {
+            if (!isAdmin || !adminWrapper || !wishesList) return;
+            adminWrapper.classList.remove('hidden'); wishesList.innerHTML='';
+            if (!items || items.length===0) { wishesList.innerHTML='<p class="text-xs text-royal-500 text-center py-2">لا توجد تهانٍ بعد.</p>'; return; }
+            [...items].sort((a,b)=>(b.createdAt||0)-(a.createdAt||0)).forEach(item=>{
+                const card=document.createElement('div'); card.className='bg-white rounded-xl p-3.5 border border-royal-200/80 text-right';
+                card.innerHTML=`<div class="flex items-center justify-between gap-2 mb-1"><span class="font-bold text-xs text-royal-900">${escapeHtml(item.name)}</span><div class="flex items-center gap-2"><span class="text-[10px] text-royal-500">${escapeHtml(formatTimestamp(item.createdAt))}</span><button type="button" data-delete-id="${escapeHtml(item.id)}" class="text-[10px] text-red-500 hover:underline cursor-pointer">حذف</button></div></div><p class="text-sm text-royal-700 whitespace-pre-wrap">${escapeHtml(item.wish)}</p>`;
+                wishesList.appendChild(card);
+            });
+            wishesList.querySelectorAll('[data-delete-id]').forEach(btn=>btn.addEventListener('click',async()=>{
+                const id=btn.getAttribute('data-delete-id'); if(!id||!db||!currentUser)return;
+                try { await deleteDoc(doc(db,'artifacts',appId,'public','data','wishes',id)); } catch(err) { console.error('Error deleting wish:',err); }
+            }));
+        }
+        async function initCloud() {
+            if (!firebaseConfig) {
+                if (isAdmin && adminWrapper && wishesList) { adminWrapper.classList.remove('hidden'); wishesList.innerHTML='<p class="text-xs text-red-600 text-center py-2">تعذر الاتصال بقاعدة البيانات في هذه البيئة.</p>'; }
+                return;
+            }
+            try {
+                const app=initializeApp(firebaseConfig); db=getFirestore(app); const auth=getAuth(app);
+                if (typeof __initial_auth_token!=='undefined' && __initial_auth_token) await signInWithCustomToken(auth,__initial_auth_token); else await signInAnonymously(auth);
+                currentUser=auth.currentUser; if(!currentUser)return;
+                wishesCol=collection(db,'artifacts',appId,'public','data','wishes');
+                if(isAdmin) {
+                    if(adminWrapper)adminWrapper.classList.remove('hidden');
+                    if(wishesList)wishesList.innerHTML='<p class="text-xs text-royal-500 text-center py-2">جاري تحميل التهاني...</p>';
+                    onSnapshot(wishesCol,snapshot=>{currentWishes=snapshot.docs.map(d=>({id:d.id,...d.data()}));renderAdminWishes(currentWishes);},error=>{console.error('Error loading wishes:',error);if(wishesList)wishesList.innerHTML='<p class="text-xs text-red-600 text-center py-2">حدث خطأ أثناء تحميل التهاني.</p>';});
+                }
+            } catch(err) { console.error('Cloud init error:',err); }
+        }
+        if(clearBtn)clearBtn.addEventListener('click',async()=>{
+            if(!isAdmin||!db||!currentUser||currentWishes.length===0)return;
+            clearBtn.disabled=true;
+            try { await Promise.all(currentWishes.map(item=>deleteDoc(doc(db,'artifacts',appId,'public','data','wishes',item.id)))); }
+            catch(err) { console.error('Error clearing wishes:',err); } finally { clearBtn.disabled=false; }
+        });
+        if(form)form.addEventListener('submit',async e=>{
+            e.preventDefault(); const name=document.getElementById('guest-name')?.value.trim()||'', wish=document.getElementById('guest-wish')?.value.trim()||'';
+            if(!name||!wish)return;
+            if(submitBtn){submitBtn.disabled=true;submitBtn.textContent='جاري الإرسال...';}
+            try {
+                if(!currentUser||!wishesCol)throw new Error('Not connected');
+                await addDoc(wishesCol,{name,wish,createdAt:Date.now()}); form.reset(); showGuestMessage('شكرًا لك على تهنئتك الجميلة! تم استلام رسالتك بنجاح.');
+            } catch(err) { console.error('Error saving wish:',err); showGuestMessage('عذرًا، تعذر إرسال التهنئة حاليًا. حاول مرة أخرى.',true); }
+            finally { if(submitBtn){submitBtn.disabled=false;submitBtn.textContent='إرسال التهنئة';} }
+        });
+        initCloud();
+    </script>
+</body>
+</html>
